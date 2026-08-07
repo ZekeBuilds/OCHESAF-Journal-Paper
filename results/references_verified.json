@@ -1,0 +1,1177 @@
+{
+  "verified": [
+    {
+      "doi": "10.3390/buildings13102442",
+      "section": "2.1",
+      "title": "Mental Health Causation in the Construction Industry: A Systematic Review Employing a Psychological Safety Climate Model",
+      "authors": [
+        {
+          "family": "Golzad",
+          "given": "Hamed"
+        },
+        {
+          "family": "Teimoory",
+          "given": "Atefeh"
+        },
+        {
+          "family": "Mousavi",
+          "given": "Seyed Javid"
+        },
+        {
+          "family": "Bayramova",
+          "given": "Aya"
+        },
+        {
+          "family": "Edwards",
+          "given": "David J."
+        }
+      ],
+      "venue": "Buildings",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "13",
+      "issue": "10",
+      "pages": "2442",
+      "publisher": "MDPI AG",
+      "cited_by": 42,
+      "url": "https://doi.org/10.3390/buildings13102442",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "golzad2023"
+    },
+    {
+      "doi": "10.1093/jpepsy/jsad056",
+      "section": "2.1",
+      "title": "Slicing Through the Layers of Pediatric Unintentional Injury With the Swiss Cheese Model: A Topical Review",
+      "authors": [
+        {
+          "family": "Pugliese",
+          "given": "Brian J"
+        },
+        {
+          "family": "Barton",
+          "given": "Benjamin K"
+        }
+      ],
+      "venue": "Journal of Pediatric Psychology",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "48",
+      "issue": "12",
+      "pages": "995-1002",
+      "publisher": "Oxford University Press (OUP)",
+      "cited_by": 3,
+      "url": "https://doi.org/10.1093/jpepsy/jsad056",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "pugliese2023"
+    },
+    {
+      "doi": "10.1007/s00420-025-02164-5",
+      "section": "2.1",
+      "title": "Association between safety climate, safety participation, safety compliance, and occupational injuries among workers in large-scale building construction projects in Ethiopia",
+      "authors": [
+        {
+          "family": "Abegaz",
+          "given": "Teferi"
+        },
+        {
+          "family": "Deressa",
+          "given": "Wakgari"
+        },
+        {
+          "family": "Moen",
+          "given": "Bente E."
+        }
+      ],
+      "venue": "International Archives of Occupational and Environmental Health",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "98",
+      "issue": "7",
+      "pages": "685-694",
+      "publisher": "Springer Science and Business Media LLC",
+      "cited_by": 3,
+      "url": "https://doi.org/10.1007/s00420-025-02164-5",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "abegaz2025"
+    },
+    {
+      "doi": "10.3390/bs15010066",
+      "section": "2.1",
+      "title": "Examining the Role of Psychological Symptoms and Safety Climate in Shaping Safety Behaviors Among Construction Workers",
+      "authors": [
+        {
+          "family": "Guo",
+          "given": "Na"
+        },
+        {
+          "family": "Liu",
+          "given": "Yong"
+        },
+        {
+          "family": "Yu",
+          "given": "Shiwang"
+        },
+        {
+          "family": "Xia",
+          "given": "Bo"
+        },
+        {
+          "family": "Cong",
+          "given": "Weiyi"
+        }
+      ],
+      "venue": "Behavioral Sciences",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "15",
+      "issue": "1",
+      "pages": "66",
+      "publisher": "MDPI AG",
+      "cited_by": 8,
+      "url": "https://doi.org/10.3390/bs15010066",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "guo2025"
+    },
+    {
+      "doi": "10.3389/fbuil.2025.1602297",
+      "section": "2.1",
+      "title": "Unveiling construction accident causation: a scientometric analysis and qualitative review of research trends",
+      "authors": [
+        {
+          "family": "Zang",
+          "given": "Haoyu"
+        },
+        {
+          "family": "Li",
+          "given": "Ming"
+        },
+        {
+          "family": "Jin",
+          "given": "Zhiyao"
+        },
+        {
+          "family": "Huang",
+          "given": "Jingfei"
+        }
+      ],
+      "venue": "Frontiers in Built Environment",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "11",
+      "issue": null,
+      "pages": null,
+      "publisher": "Frontiers Media SA",
+      "cited_by": 7,
+      "url": "https://doi.org/10.3389/fbuil.2025.1602297",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "zang2025"
+    },
+    {
+      "doi": "10.1177/20552076261459551",
+      "section": "2.1",
+      "title": "Safeguarding AI-driven digital health – An adaptation of the Swiss cheese model for safety",
+      "authors": [
+        {
+          "family": "Denecke",
+          "given": "Kerstin"
+        }
+      ],
+      "venue": "DIGITAL HEALTH",
+      "year": 2026,
+      "type": "journal-article",
+      "volume": "12",
+      "issue": null,
+      "pages": null,
+      "publisher": "SAGE Publications",
+      "cited_by": 0,
+      "url": "https://doi.org/10.1177/20552076261459551",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "denecke2026"
+    },
+    {
+      "doi": "10.3390/buildings16071298",
+      "section": "2.1",
+      "title": "An LLM–BERT and Complex Network Framework for Construction Accident Causation Analysis",
+      "authors": [
+        {
+          "family": "Deng",
+          "given": "Ruyu"
+        },
+        {
+          "family": "Zhang",
+          "given": "Ruoxue"
+        },
+        {
+          "family": "Mao",
+          "given": "Yihua"
+        }
+      ],
+      "venue": "Buildings",
+      "year": 2026,
+      "type": "journal-article",
+      "volume": "16",
+      "issue": "7",
+      "pages": "1298",
+      "publisher": "MDPI AG",
+      "cited_by": 0,
+      "url": "https://doi.org/10.3390/buildings16071298",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "deng2026"
+    },
+    {
+      "doi": "10.3390/ijerph20136221",
+      "section": "2.2",
+      "title": "Occupational Safety and Health Equity Impacts of Artificial Intelligence: A Scoping Review",
+      "authors": [
+        {
+          "family": "Fisher",
+          "given": "Elizabeth"
+        },
+        {
+          "family": "Flynn",
+          "given": "Michael A."
+        },
+        {
+          "family": "Pratap",
+          "given": "Preethi"
+        },
+        {
+          "family": "Vietas",
+          "given": "Jay A."
+        }
+      ],
+      "venue": "International Journal of Environmental Research and Public Health",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "20",
+      "issue": "13",
+      "pages": "6221",
+      "publisher": "MDPI AG",
+      "cited_by": 57,
+      "url": "https://doi.org/10.3390/ijerph20136221",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "fisher2023"
+    },
+    {
+      "doi": "10.24840/2184-0954_007-001_001586",
+      "section": "2.2",
+      "title": "Machine learning in Occupational Safety and Health - a systematic review",
+      "authors": [
+        {
+          "family": "Maheronnaghsh",
+          "given": "Sara"
+        },
+        {
+          "family": "Zolfagharnasab",
+          "given": "Hooshiar"
+        },
+        {
+          "family": "Gorgich",
+          "given": "Malihe"
+        },
+        {
+          "family": "Duarte",
+          "given": "J."
+        }
+      ],
+      "venue": "International Journal of Occupational and Environmental Safety",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "7",
+      "issue": "1",
+      "pages": "14-32",
+      "publisher": "University of Porto",
+      "cited_by": 11,
+      "url": "https://doi.org/10.24840/2184-0954_007-001_001586",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "maheronnaghsh2023"
+    },
+    {
+      "doi": "10.1007/s44244-023-00009-z",
+      "section": "2.2",
+      "title": "Approach to provide interpretability in machine learning models for image classification",
+      "authors": [
+        {
+          "family": "Stadlhofer",
+          "given": "Anja"
+        },
+        {
+          "family": "Mezhuyev",
+          "given": "Vitaliy"
+        }
+      ],
+      "venue": "Industrial Artificial Intelligence",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "1",
+      "issue": "1",
+      "pages": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "cited_by": 21,
+      "url": "https://doi.org/10.1007/s44244-023-00009-z",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "stadlhofer2023"
+    },
+    {
+      "doi": "10.23749/mdl.v115i2.15835",
+      "section": "2.2",
+      "title": "Artificial Intelligence and Occupational Health and Safety, Benefits and Drawbacks",
+      "authors": [
+        {
+          "family": "El-Helaly",
+          "given": "Mohamed"
+        }
+      ],
+      "venue": "La Medicina del Lavoro",
+      "year": 2024,
+      "type": "journal-article",
+      "volume": "115",
+      "issue": "2",
+      "pages": "e2024014",
+      "publisher": "Mattioli1885",
+      "cited_by": 36,
+      "url": "https://doi.org/10.23749/mdl.v115i2.15835",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "elhelaly2024"
+    },
+    {
+      "doi": "10.7717/peerj-cs.1985",
+      "section": "2.2",
+      "title": "Contextualizing injury severity from occupational accident reports using an optimized deep learning prediction model",
+      "authors": [
+        {
+          "family": "Khairuddin",
+          "given": "Mohamed Zul Fadhli"
+        },
+        {
+          "family": "Sankaranarayanan",
+          "given": "Suresh"
+        },
+        {
+          "family": "Hasikin",
+          "given": "Khairunnisa"
+        },
+        {
+          "family": "Abd Razak",
+          "given": "Nasrul Anuar"
+        },
+        {
+          "family": "Omar",
+          "given": "Rosidah"
+        }
+      ],
+      "venue": "PeerJ Computer Science",
+      "year": 2024,
+      "type": "journal-article",
+      "volume": "10",
+      "issue": null,
+      "pages": "e1985",
+      "publisher": "PeerJ",
+      "cited_by": 13,
+      "url": "https://doi.org/10.7717/peerj-cs.1985",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "khairuddin2024"
+    },
+    {
+      "doi": "10.1093/joccuh/uiad017",
+      "section": "2.2",
+      "title": "Artificial intelligence in advancing occupational health and safety: an encapsulation of developments",
+      "authors": [
+        {
+          "family": "Shah",
+          "given": "Immad A"
+        },
+        {
+          "family": "Mishra",
+          "given": "SukhDev"
+        }
+      ],
+      "venue": "Journal of Occupational Health",
+      "year": 2024,
+      "type": "journal-article",
+      "volume": "66",
+      "issue": "1",
+      "pages": null,
+      "publisher": "Oxford University Press (OUP)",
+      "cited_by": 84,
+      "url": "https://doi.org/10.1093/joccuh/uiad017",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "shah2024"
+    },
+    {
+      "doi": "10.18621/eurj.1561840",
+      "section": "2.2",
+      "title": "Transformative role of artificial intelligence in enhancing occupational health and safety: A systematic review and meta-analysis",
+      "authors": [
+        {
+          "family": "Karadağ",
+          "given": "Turabi"
+        }
+      ],
+      "venue": "The European Research Journal",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "11",
+      "issue": "3",
+      "pages": "611-638",
+      "publisher": "Nicaea Medical Publishing Limited Company",
+      "cited_by": 3,
+      "url": "https://doi.org/10.18621/eurj.1561840",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "karada2025"
+    },
+    {
+      "doi": "10.3390/systems14030282",
+      "section": "2.2",
+      "title": "A Multidimensional Traffic Accident Causation Index for Severity Modeling Using Explainable Machine Learning",
+      "authors": [
+        {
+          "family": "Şenol",
+          "given": "Halil İbrahim"
+        },
+        {
+          "family": "Sarıışık",
+          "given": "Gencay"
+        }
+      ],
+      "venue": "Systems",
+      "year": 2026,
+      "type": "journal-article",
+      "volume": "14",
+      "issue": "3",
+      "pages": "282",
+      "publisher": "MDPI AG",
+      "cited_by": 0,
+      "url": "https://doi.org/10.3390/systems14030282",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "enol2026"
+    },
+    {
+      "doi": "10.3390/app12168268",
+      "section": "2.3",
+      "title": "Deep Learning-Based Automatic Safety Helmet Detection System for Construction Safety",
+      "authors": [
+        {
+          "family": "Hayat",
+          "given": "Ahatsham"
+        },
+        {
+          "family": "Morgado-Dias",
+          "given": "Fernando"
+        }
+      ],
+      "venue": "Applied Sciences",
+      "year": 2022,
+      "type": "journal-article",
+      "volume": "12",
+      "issue": "16",
+      "pages": "8268",
+      "publisher": "MDPI AG",
+      "cited_by": 117,
+      "url": "https://doi.org/10.3390/app12168268",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "hayat2022"
+    },
+    {
+      "doi": "10.1038/s41598-022-20282-9",
+      "section": "2.3",
+      "title": "The compliance of head-mounted industrial PPE by using deep learning object detectors",
+      "authors": [
+        {
+          "family": "Isailovic",
+          "given": "Velibor"
+        },
+        {
+          "family": "Peulic",
+          "given": "Aleksandar"
+        },
+        {
+          "family": "Djapan",
+          "given": "Marko"
+        },
+        {
+          "family": "Savkovic",
+          "given": "Marija"
+        },
+        {
+          "family": "Vukicevic",
+          "given": "Arso M."
+        }
+      ],
+      "venue": "Scientific Reports",
+      "year": 2022,
+      "type": "journal-article",
+      "volume": "12",
+      "issue": "1",
+      "pages": null,
+      "publisher": "Springer Science and Business Media LLC",
+      "cited_by": 25,
+      "url": "https://doi.org/10.1038/s41598-022-20282-9",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "isailovic2022"
+    },
+    {
+      "doi": "10.3389/fbuil.2023.1288445",
+      "section": "2.3",
+      "title": "YOLO-LHD: an enhanced lightweight approach for helmet wearing detection in industrial environments",
+      "authors": [
+        {
+          "family": "Hu",
+          "given": "Lianhua"
+        },
+        {
+          "family": "Ren",
+          "given": "Jiaqi"
+        }
+      ],
+      "venue": "Frontiers in Built Environment",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "9",
+      "issue": null,
+      "pages": null,
+      "publisher": "Frontiers Media SA",
+      "cited_by": 14,
+      "url": "https://doi.org/10.3389/fbuil.2023.1288445",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "hu2023"
+    },
+    {
+      "doi": "10.3390/s23020944",
+      "section": "2.3",
+      "title": "Construction Site Safety Management: A Computer Vision and Deep Learning Approach",
+      "authors": [
+        {
+          "family": "Lee",
+          "given": "Jaekyu"
+        },
+        {
+          "family": "Lee",
+          "given": "Sangyub"
+        }
+      ],
+      "venue": "Sensors",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "23",
+      "issue": "2",
+      "pages": "944",
+      "publisher": "MDPI AG",
+      "cited_by": 77,
+      "url": "https://doi.org/10.3390/s23020944",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "lee2023"
+    },
+    {
+      "doi": "10.3390/app131910700",
+      "section": "2.3",
+      "title": "Faster R-CNN-LSTM Construction Site Unsafe Behavior Recognition Model",
+      "authors": [
+        {
+          "family": "Li",
+          "given": "Xu"
+        },
+        {
+          "family": "Hao",
+          "given": "Tianxuan"
+        },
+        {
+          "family": "Li",
+          "given": "Fan"
+        },
+        {
+          "family": "Zhao",
+          "given": "Lizhen"
+        },
+        {
+          "family": "Wang",
+          "given": "Zehua"
+        }
+      ],
+      "venue": "Applied Sciences",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "13",
+      "issue": "19",
+      "pages": "10700",
+      "publisher": "MDPI AG",
+      "cited_by": 26,
+      "url": "https://doi.org/10.3390/app131910700",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "li2023"
+    },
+    {
+      "doi": "10.1371/journal.pone.0292970",
+      "section": "2.3",
+      "title": "A new method for safety helmet detection based on convolutional neural network",
+      "authors": [
+        {
+          "family": "Qian",
+          "given": "YueJing"
+        },
+        {
+          "family": "Wang",
+          "given": "Bo"
+        }
+      ],
+      "venue": "PLOS ONE",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "18",
+      "issue": "10",
+      "pages": "e0292970",
+      "publisher": "Public Library of Science (PLoS)",
+      "cited_by": 13,
+      "url": "https://doi.org/10.1371/journal.pone.0292970",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "qian2023"
+    },
+    {
+      "doi": "10.3390/electronics13234589",
+      "section": "2.3",
+      "title": "A Safety Helmet Detection Model Based on YOLOv8-ADSC in Complex Working Environments",
+      "authors": [
+        {
+          "family": "Wang",
+          "given": "Jingyang"
+        },
+        {
+          "family": "Sang",
+          "given": "Bokai"
+        },
+        {
+          "family": "Zhang",
+          "given": "Bo"
+        },
+        {
+          "family": "Liu",
+          "given": "Wei"
+        }
+      ],
+      "venue": "Electronics",
+      "year": 2024,
+      "type": "journal-article",
+      "volume": "13",
+      "issue": "23",
+      "pages": "4589",
+      "publisher": "MDPI AG",
+      "cited_by": 17,
+      "url": "https://doi.org/10.3390/electronics13234589",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "wang2024"
+    },
+    {
+      "doi": "10.3390/e26070591",
+      "section": "2.3",
+      "title": "ESE-YOLOv8: A Novel Object Detection Algorithm for Safety Belt Detection during Working at Heights",
+      "authors": [
+        {
+          "family": "Zhou",
+          "given": "Qirui"
+        },
+        {
+          "family": "Liu",
+          "given": "Dandan"
+        },
+        {
+          "family": "An",
+          "given": "Kang"
+        }
+      ],
+      "venue": "Entropy",
+      "year": 2024,
+      "type": "journal-article",
+      "volume": "26",
+      "issue": "7",
+      "pages": "591",
+      "publisher": "MDPI AG",
+      "cited_by": 12,
+      "url": "https://doi.org/10.3390/e26070591",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "zhou2024"
+    },
+    {
+      "doi": "10.3390/app15041853",
+      "section": "2.3",
+      "title": "An Improved YOLOv5s-Based Algorithm for Unsafe Behavior Detection of Construction Workers in Construction Scenarios",
+      "authors": [
+        {
+          "family": "Liu",
+          "given": "Yongqiang"
+        },
+        {
+          "family": "Wang",
+          "given": "Pengxiang"
+        },
+        {
+          "family": "Li",
+          "given": "Haomin"
+        }
+      ],
+      "venue": "Applied Sciences",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "15",
+      "issue": "4",
+      "pages": "1853",
+      "publisher": "MDPI AG",
+      "cited_by": 8,
+      "url": "https://doi.org/10.3390/app15041853",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "liu2025"
+    },
+    {
+      "doi": "10.36548/jiip.2025.1.009",
+      "section": "2.3",
+      "title": "CSOD-24: Construction Site Object Detection Dataset for Safety Monitoring at Construction Site using Deep Learning",
+      "authors": [
+        {
+          "family": "Shrigandhi",
+          "given": "Meenakshi N."
+        },
+        {
+          "family": "Gengaje",
+          "given": "Sachin R."
+        }
+      ],
+      "venue": "Journal of Innovative Image Processing",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "7",
+      "issue": "1",
+      "pages": "182-206",
+      "publisher": "Inventive Research Organization",
+      "cited_by": 4,
+      "url": "https://doi.org/10.36548/jiip.2025.1.009",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "shrigandhi2025"
+    },
+    {
+      "doi": "10.1371/journal.pone.0321713",
+      "section": "2.3",
+      "title": "Advancing construction safety: YOLOv8-CGS helmet detection model",
+      "authors": [
+        {
+          "family": "Wu",
+          "given": "Zhihui"
+        },
+        {
+          "family": "Lei",
+          "given": "Xiaojia"
+        },
+        {
+          "family": "Kumar",
+          "given": "Munish"
+        }
+      ],
+      "venue": "PLOS One",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "20",
+      "issue": "5",
+      "pages": "e0321713",
+      "publisher": "Public Library of Science (PLoS)",
+      "cited_by": 7,
+      "url": "https://doi.org/10.1371/journal.pone.0321713",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "wu2025"
+    },
+    {
+      "doi": "10.1108/ci-04-2023-0062",
+      "section": "2.3",
+      "title": "Innovations in safety management for construction sites: the role of deep learning and computer vision techniques",
+      "authors": [
+        {
+          "family": "Mohy",
+          "given": "Amr A."
+        },
+        {
+          "family": "Bassioni",
+          "given": "Hesham A."
+        },
+        {
+          "family": "Elgendi",
+          "given": "Elbadr O."
+        },
+        {
+          "family": "Hassan",
+          "given": "Tarek M."
+        }
+      ],
+      "venue": "Construction Innovation",
+      "year": 2026,
+      "type": "journal-article",
+      "volume": "26",
+      "issue": "2",
+      "pages": "551-578",
+      "publisher": "Emerald",
+      "cited_by": 17,
+      "url": "https://doi.org/10.1108/ci-04-2023-0062",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "mohy2026"
+    },
+    {
+      "doi": "10.3390/s22249729",
+      "section": "2.4",
+      "title": "Automated and Continuous Fatigue Monitoring in Construction Workers Using Forearm EMG and IMU Wearable Sensors and Recurrent Neural Network",
+      "authors": [
+        {
+          "family": "Bangaru",
+          "given": "Srikanth Sagar"
+        },
+        {
+          "family": "Wang",
+          "given": "Chao"
+        },
+        {
+          "family": "Aghazadeh",
+          "given": "Fereydoun"
+        }
+      ],
+      "venue": "Sensors",
+      "year": 2022,
+      "type": "journal-article",
+      "volume": "22",
+      "issue": "24",
+      "pages": "9729",
+      "publisher": "MDPI AG",
+      "cited_by": 61,
+      "url": "https://doi.org/10.3390/s22249729",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "bangaru2022"
+    },
+    {
+      "doi": "10.3390/s24248102",
+      "section": "2.4",
+      "title": "Safety After Dark: A Privacy Compliant and Real-Time Edge Computing Intelligent Video Analytics for Safer Public Transportation",
+      "authors": [
+        {
+          "family": "Barthelemy",
+          "given": "Johan"
+        },
+        {
+          "family": "Iqbal",
+          "given": "Umair"
+        },
+        {
+          "family": "Qian",
+          "given": "Yan"
+        },
+        {
+          "family": "Amirghasemi",
+          "given": "Mehrdad"
+        },
+        {
+          "family": "Perez",
+          "given": "Pascal"
+        }
+      ],
+      "venue": "Sensors",
+      "year": 2024,
+      "type": "journal-article",
+      "volume": "24",
+      "issue": "24",
+      "pages": "8102",
+      "publisher": "MDPI AG",
+      "cited_by": 7,
+      "url": "https://doi.org/10.3390/s24248102",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "barthelemy2024"
+    },
+    {
+      "doi": "10.1093/annweh/wxae057",
+      "section": "2.4",
+      "title": "Worker perspectives on improving occupational health and safety using wearable sensors: a cross-sectional survey",
+      "authors": [
+        {
+          "family": "Mueller",
+          "given": "William"
+        },
+        {
+          "family": "Smith",
+          "given": "Alice"
+        },
+        {
+          "family": "Kuijpers",
+          "given": "Eelco"
+        },
+        {
+          "family": "Pronk",
+          "given": "Anjoeka"
+        },
+        {
+          "family": "Loh",
+          "given": "Miranda"
+        }
+      ],
+      "venue": "Annals of Work Exposures and Health",
+      "year": 2024,
+      "type": "journal-article",
+      "volume": "68",
+      "issue": "8",
+      "pages": "867-873",
+      "publisher": "Oxford University Press (OUP)",
+      "cited_by": 5,
+      "url": "https://doi.org/10.1093/annweh/wxae057",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "mueller2024"
+    },
+    {
+      "doi": "10.3390/s25103204",
+      "section": "2.4",
+      "title": "Oxygen Uptake Prediction for Timely Construction Worker Fatigue Monitoring Through Wearable Sensing Data Fusion",
+      "authors": [
+        {
+          "family": "Bangaru",
+          "given": "Srikanth Sagar"
+        },
+        {
+          "family": "Wang",
+          "given": "Chao"
+        },
+        {
+          "family": "Aghazadeh",
+          "given": "Fereydoun"
+        },
+        {
+          "family": "Muley",
+          "given": "Shashank"
+        },
+        {
+          "family": "Willoughby",
+          "given": "Sueed"
+        }
+      ],
+      "venue": "Sensors",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "25",
+      "issue": "10",
+      "pages": "3204",
+      "publisher": "MDPI AG",
+      "cited_by": 8,
+      "url": "https://doi.org/10.3390/s25103204",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "bangaru2025"
+    },
+    {
+      "doi": "10.1108/sasbe-10-2022-0224",
+      "section": "2.4",
+      "title": "Smart personal protective equipment for intelligent construction safety monitoring",
+      "authors": [
+        {
+          "family": "Rashidi",
+          "given": "Ali"
+        },
+        {
+          "family": "Woon",
+          "given": "George Lukic"
+        },
+        {
+          "family": "Dasandara",
+          "given": "Miyami"
+        },
+        {
+          "family": "Bazghaleh",
+          "given": "Mohsen"
+        },
+        {
+          "family": "Pasbakhsh",
+          "given": "Pooria"
+        }
+      ],
+      "venue": "Smart and Sustainable Built Environment",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "14",
+      "issue": "3",
+      "pages": "835-858",
+      "publisher": "Emerald",
+      "cited_by": 31,
+      "url": "https://doi.org/10.1108/sasbe-10-2022-0224",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "rashidi2025"
+    },
+    {
+      "doi": "10.3390/app131910599",
+      "section": "3.2",
+      "title": "Deep Learning and Text Mining: Classifying and Extracting Key Information from Construction Accident Narratives",
+      "authors": [
+        {
+          "family": "Li",
+          "given": "Jue"
+        },
+        {
+          "family": "Wu",
+          "given": "Chang"
+        }
+      ],
+      "venue": "Applied Sciences",
+      "year": 2023,
+      "type": "journal-article",
+      "volume": "13",
+      "issue": "19",
+      "pages": "10599",
+      "publisher": "MDPI AG",
+      "cited_by": 35,
+      "url": "https://doi.org/10.3390/app131910599",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "li2023a"
+    },
+    {
+      "doi": "10.1108/ecam-04-2025-0692",
+      "section": "3.2",
+      "title": "Automatic classification of construction accident reports using BERTopic-GLDA approach",
+      "authors": [
+        {
+          "family": "Wang",
+          "given": "Jun"
+        },
+        {
+          "family": "Qu",
+          "given": "Ziyi"
+        },
+        {
+          "family": "Wu",
+          "given": "Shujie"
+        },
+        {
+          "family": "Skitmore",
+          "given": "Martin"
+        },
+        {
+          "family": "Ma",
+          "given": "Leyuan"
+        }
+      ],
+      "venue": "Engineering, Construction and Architectural Management",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": null,
+      "issue": null,
+      "pages": "1-30",
+      "publisher": "Emerald",
+      "cited_by": 5,
+      "url": "https://doi.org/10.1108/ecam-04-2025-0692",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "wang2025"
+    },
+    {
+      "doi": "10.1177/03611981221074370",
+      "section": "3.3",
+      "title": "Efficient Histogram-Based Gradient Boosting Approach for Accident Severity Prediction With Multisource Data",
+      "authors": [
+        {
+          "family": "Tamim Kashifi",
+          "given": "Mohammad"
+        },
+        {
+          "family": "Ahmad",
+          "given": "Irfan"
+        }
+      ],
+      "venue": "Transportation Research Record: Journal of the Transportation Research Board",
+      "year": 2022,
+      "type": "journal-article",
+      "volume": "2676",
+      "issue": "6",
+      "pages": "236-258",
+      "publisher": "SAGE Publications",
+      "cited_by": 62,
+      "url": "https://doi.org/10.1177/03611981221074370",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "tamimkashifi2022"
+    },
+    {
+      "doi": "10.3390/electronics13153036",
+      "section": "3.3",
+      "title": "Toward Safer Roads: Predicting the Severity of Traffic Accidents in Montreal Using Machine Learning",
+      "authors": [
+        {
+          "family": "Muktar",
+          "given": "Bappa"
+        },
+        {
+          "family": "Fono",
+          "given": "Vincent"
+        }
+      ],
+      "venue": "Electronics",
+      "year": 2024,
+      "type": "journal-article",
+      "volume": "13",
+      "issue": "15",
+      "pages": "3036",
+      "publisher": "MDPI AG",
+      "cited_by": 5,
+      "url": "https://doi.org/10.3390/electronics13153036",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "muktar2024"
+    },
+    {
+      "doi": "10.70102/afts.2025.1833.535",
+      "section": "3.3",
+      "title": "A BENCHMARK COMPARISON OF SIMPLE CNN, RESNET-50, AND EFFICIENTNET FOR IMAGE CLASSIFICATION",
+      "authors": [
+        {
+          "family": "Sakila",
+          "given": "V. Sahaya"
+        },
+        {
+          "family": "Sujeetha",
+          "given": "R."
+        },
+        {
+          "family": "Ramanathan",
+          "given": "S.V."
+        },
+        {
+          "family": "Raj",
+          "given": "M. Adhithya"
+        },
+        {
+          "family": "Regin",
+          "given": "B. Philip"
+        }
+      ],
+      "venue": "Archives for Technical Sciences",
+      "year": 2025,
+      "type": "journal-article",
+      "volume": "2",
+      "issue": "33",
+      "pages": "535-547",
+      "publisher": "National Institute of STEM Research",
+      "cited_by": 1,
+      "url": "https://doi.org/10.70102/afts.2025.1833.535",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "sakila2025"
+    },
+    {
+      "doi": "10.3390/futuretransp6020088",
+      "section": "3.3",
+      "title": "Prediction of Large-Scale Traffic Accident Severity in Qatar: A Binary Reformulation Approach for Extreme Class Imbalance with Interpretable AI",
+      "authors": [
+        {
+          "family": "Alshriem",
+          "given": "Mohammed"
+        },
+        {
+          "family": "Yang",
+          "given": "Yin"
+        }
+      ],
+      "venue": "Future Transportation",
+      "year": 2026,
+      "type": "journal-article",
+      "volume": "6",
+      "issue": "2",
+      "pages": "88",
+      "publisher": "MDPI AG",
+      "cited_by": 2,
+      "url": "https://doi.org/10.3390/futuretransp6020088",
+      "verified_against": "api.crossref.org/works",
+      "bibkey": "alshriem2026"
+    }
+  ],
+  "failed": []
+}

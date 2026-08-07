@@ -1,0 +1,1199 @@
+{
+  "module": "D - unsafe behaviour / PPE monitoring on video",
+  "detector": "YOLOv8n fine-tuned in Module C",
+  "device": "cpu",
+  "imgsz": 512,
+  "confidence_threshold": 0.25,
+  "caveat": "Source videos carry no frame-level ground truth. Detection accuracy is therefore NOT measured here and is not claimed; accuracy figures come from Module C. This module measures throughput and temporal behaviour only.",
+  "videos": [
+    {
+      "video": "Workers dismantling scaffolding",
+      "file": "workers_dismantling_scaffolding.ogv",
+      "licence": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Workers_dismantling_scaffolding.ogv",
+      "rationale": "workers at height; scaffolding dismantling is a fall-risk task",
+      "resolution": "1920x1080",
+      "source_fps": 24.0,
+      "frames_in_file": 1896,
+      "frames_sampled": 79,
+      "sample_rate_fps": 1.0,
+      "throughput": {
+        "mean_latency_s": 0.07148523270329342,
+        "median_latency_s": 0.03600144386291504,
+        "p95_latency_s": 0.04339835643768308,
+        "fps_cpu": 13.98890319278388
+      },
+      "detections": {
+        "total": 44,
+        "mean_per_frame": 0.5569620253164557,
+        "frames_with_none": 42,
+        "by_class": {
+          "hardhat": 30,
+          "dump truck": 11,
+          "excavators": 3
+        }
+      },
+      "ppe": {
+        "compliant_instances": 30,
+        "violation_instances": 0,
+        "compliance_rate": 1.0
+      },
+      "timeline": [
+        {
+          "t_sec": 0.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 1.0,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 2,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 2
+          }
+        },
+        {
+          "t_sec": 2.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 3.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 4.0,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 2,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 2
+          }
+        },
+        {
+          "t_sec": 5.0,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 2,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 2
+          }
+        },
+        {
+          "t_sec": 6.0,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 2,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 2
+          }
+        },
+        {
+          "t_sec": 7.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 8.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 9.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 10.0,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 2,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 2
+          }
+        },
+        {
+          "t_sec": 11.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 12.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 13.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 14.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 15.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 16.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 17.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 18.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 19.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 20.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 21.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 22.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 23.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 24.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 25.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 26.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 27.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 28.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 29.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 30.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 31.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 32.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 33.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 34.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 35.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 36.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 37.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 38.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 39.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 40.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 41.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 42.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 43.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 44.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 45.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 46.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 47.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 48.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 49.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 50.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 51.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 52.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 53.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 54.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 55.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 56.0,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 2,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 2
+          }
+        },
+        {
+          "t_sec": 57.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 58.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 59.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 60.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 61.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 62.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 63.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 64.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 65.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 66.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 67.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 68.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 69.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 70.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 71.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 72.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 73.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 74.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 75.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 76.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "dump truck": 1
+          }
+        },
+        {
+          "t_sec": 77.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 78.0,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 2,
+          "by_class": {
+            "excavators": 2
+          }
+        }
+      ]
+    },
+    {
+      "video": "Building construction excavator, Moira Close, Broadwater Farm, Haringey 2025",
+      "file": "construction_excavator.webm",
+      "licence": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Building_construction_Excavator_Moira_Close_Broadwater_Farm_Haringey_2025_01.webm",
+      "rationale": "mobile plant operating near pedestrians; struck-by risk",
+      "resolution": "1920x1080",
+      "source_fps": 29.97,
+      "frames_in_file": 929,
+      "frames_sampled": 31,
+      "sample_rate_fps": 1.0,
+      "throughput": {
+        "mean_latency_s": 0.07253832970896075,
+        "median_latency_s": 0.05599856376647949,
+        "p95_latency_s": 0.08999943733215332,
+        "fps_cpu": 13.785815085792757
+      },
+      "detections": {
+        "total": 48,
+        "mean_per_frame": 1.5483870967741935,
+        "frames_with_none": 6,
+        "by_class": {
+          "excavators": 44,
+          "hardhat": 4
+        }
+      },
+      "ppe": {
+        "compliant_instances": 4,
+        "violation_instances": 0,
+        "compliance_rate": 1.0
+      },
+      "timeline": [
+        {
+          "t_sec": 0.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 1.0,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 2,
+          "by_class": {
+            "excavators": 2
+          }
+        },
+        {
+          "t_sec": 2.0,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 3.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 4.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 5.0,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 6.01,
+          "detections": 3,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 2,
+          "by_class": {
+            "excavators": 2,
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 7.01,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 8.01,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 9.01,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 10.01,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1,
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 11.01,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 2,
+          "by_class": {
+            "excavators": 2
+          }
+        },
+        {
+          "t_sec": 12.01,
+          "detections": 3,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 3,
+          "by_class": {
+            "excavators": 3
+          }
+        },
+        {
+          "t_sec": 13.01,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "hardhat": 1,
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 14.01,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 15.02,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 2,
+          "by_class": {
+            "excavators": 2
+          }
+        },
+        {
+          "t_sec": 16.02,
+          "detections": 2,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 2,
+          "by_class": {
+            "excavators": 2
+          }
+        },
+        {
+          "t_sec": 17.02,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 18.02,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 19.02,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 20.02,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        },
+        {
+          "t_sec": 21.02,
+          "detections": 3,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 3,
+          "by_class": {
+            "excavators": 3
+          }
+        },
+        {
+          "t_sec": 22.02,
+          "detections": 4,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 4,
+          "by_class": {
+            "excavators": 4
+          }
+        },
+        {
+          "t_sec": 23.02,
+          "detections": 4,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 4,
+          "by_class": {
+            "excavators": 4
+          }
+        },
+        {
+          "t_sec": 24.02,
+          "detections": 6,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 6,
+          "by_class": {
+            "excavators": 6
+          }
+        },
+        {
+          "t_sec": 25.03,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 26.03,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 27.03,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 28.03,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 1,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {
+            "hardhat": 1
+          }
+        },
+        {
+          "t_sec": 29.03,
+          "detections": 0,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 0,
+          "by_class": {}
+        },
+        {
+          "t_sec": 30.03,
+          "detections": 1,
+          "persons": 0,
+          "compliant_ppe": 0,
+          "violations": 0,
+          "plant": 1,
+          "by_class": {
+            "excavators": 1
+          }
+        }
+      ]
+    }
+  ],
+  "overall_fps_cpu": 13.886616651483626
+}

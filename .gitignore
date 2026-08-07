@@ -1,0 +1,62 @@
+# Claude
+.claude/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+memory/
+
+# Scratch / temp folders
+_temp/
+_local/
+
+# Environment / secrets
+.env
+.env.*
+
+# Code review graph
+.code-review-graph/
+
+# ---------------------------------------------------------------------------
+# Project-specific: everything below is regenerable, and large.
+# ---------------------------------------------------------------------------
+
+# Raw and processed datasets, ~2.5 GB.
+# Rebuild with: python scripts/download_data.py
+data/
+
+# Trained detector weights and Ultralytics run artefacts, ~26 MB.
+# Rebuild with: python scripts/module_c_detection.py
+results/yolo/
+
+# Intermediate checkpoint of Module B results; the final file is committed.
+results/module_b_partial.json
+
+# Packaged submission bundle, ~21 MB (contains an 18 MB CSV sample).
+# Rebuild with: python scripts/prepare_submission.py
+submission/
+
+# The six-page variant is not the deliverable
+paper/Group2_JournalPaper_Short.*
+
+# One-off orchestration scripts written to recover from mid-run crashes during
+# development. run_all.sh is the entry point; these would only confuse readers.
+scripts/run_after_c.sh
+scripts/run_final.sh
+scripts/run_module_a_rerun.sh
+scripts/run_remaining.sh
+scripts/run_resume.sh
+
+# COCO-pretrained YOLOv8n checkpoint. Ultralytics downloads this automatically
+# on first use, so it is a third-party artefact rather than project output.
+yolov8n.pt
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store

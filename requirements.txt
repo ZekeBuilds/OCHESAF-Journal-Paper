@@ -1,0 +1,20 @@
+# Exact versions this study was run with (Python 3.12, Windows, CPU only).
+# torch is the CPU build: install it from the PyTorch CPU index, see README.
+
+pandas==3.0.5
+numpy==2.4.5
+scipy==1.16.3
+scikit-learn==1.8.0
+matplotlib==3.10.9
+opencv-python==4.13.0.92
+pillow==12.2.0
+requests==2.34.2
+python-docx==1.2.0
+ultralytics==8.4.115
+
+# torch / torchvision: CPU wheels, installed separately (see README)
+# torch==2.13.0+cpu
+# torchvision==0.28.0+cpu
+
+# Windows only, used by scripts/export_pdf.py to drive Word for PDF export
+pywin32; sys_platform == "win32"

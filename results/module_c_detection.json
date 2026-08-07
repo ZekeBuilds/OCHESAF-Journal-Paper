@@ -1,0 +1,184 @@
+{
+  "model": "YOLOv8n",
+  "pretrained": "COCO",
+  "device": "cpu",
+  "epochs": 60,
+  "imgsz": 512,
+  "batch": 8,
+  "seed": 42,
+  "train_minutes": 0.0,
+  "train_minutes_is_partial": true,
+  "epochs_completed": 55,
+  "dataset": {
+    "name": "keremberke/construction-safety-object-detection",
+    "splits": {
+      "train": {
+        "images": 307,
+        "boxes": 799
+      },
+      "valid": {
+        "images": 57,
+        "boxes": 221
+      },
+      "test": {
+        "images": 34,
+        "boxes": 73
+      }
+    },
+    "classes": [
+      "barricade",
+      "dumpster",
+      "excavators",
+      "gloves",
+      "hardhat",
+      "mask",
+      "no-hardhat",
+      "no-mask",
+      "no-safety vest",
+      "person",
+      "safety net",
+      "safety shoes",
+      "safety vest",
+      "dump truck",
+      "mini-van",
+      "truck",
+      "wheel loader"
+    ]
+  },
+  "test_metrics": {
+    "mAP50": 0.3698813117828262,
+    "mAP50_95": 0.24823537886743238,
+    "precision_mean": 0.8387166825547107,
+    "recall_mean": 0.34446553185913403
+  },
+  "valid_metrics": {
+    "mAP50": 0.4229675571036854,
+    "mAP50_95": 0.2763496157195784,
+    "precision_mean": 0.8085634542190611,
+    "recall_mean": 0.36559876458362073
+  },
+  "per_class": {
+    "gloves": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    "hardhat": {
+      "precision": 0.747009373916143,
+      "recall": 0.6875,
+      "ap50": 0.6747093657406424,
+      "ap50_95": 0.3466794334161093
+    },
+    "no-hardhat": {
+      "precision": 0.6357155781654156,
+      "recall": 0.42857142857142855,
+      "ap50": 0.5218181818181817,
+      "ap50_95": 0.30571212121212116
+    },
+    "no-mask": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    "no-safety vest": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.12257352941176469,
+      "ap50_95": 0.05121120689655172
+    },
+    "person": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.021021205265322918,
+      "ap50_95": 0.006602552076848985
+    },
+    "safety vest": {
+      "precision": 0.4341205105512679,
+      "recall": 0.5,
+      "ap50": 0.25702380952380954,
+      "ap50_95": 0.17728242147922998
+    },
+    "dump truck": {
+      "precision": 1.0,
+      "recall": 0.817451691494111,
+      "ap50": 0.835,
+      "ap50_95": 0.6646900584795321
+    },
+    "wheel loader": {
+      "precision": 0.7316046803595688,
+      "recall": 0.6666666666666666,
+      "ap50": 0.8967857142857144,
+      "ap50_95": 0.6819406162464987
+    }
+  },
+  "per_class_valid": {
+    "excavators": {
+      "precision": 0.685403274482358,
+      "recall": 1.0,
+      "ap50": 0.995,
+      "ap50_95": 0.5258333333333333
+    },
+    "gloves": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    "hardhat": {
+      "precision": 0.7243676793012576,
+      "recall": 0.4956521739130435,
+      "ap50": 0.6610174501287587,
+      "ap50_95": 0.2705244550267155
+    },
+    "no-hardhat": {
+      "precision": 0.7189922679461369,
+      "recall": 0.8551536842250024,
+      "ap50": 0.8887908496732025,
+      "ap50_95": 0.6109767457860338
+    },
+    "no-mask": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    "no-safety vest": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.0018750000000000001,
+      "ap50_95": 0.0009375000000000002
+    },
+    "person": {
+      "precision": 1.0,
+      "recall": 0.0,
+      "ap50": 0.016582679677183652,
+      "ap50_95": 0.006978331117341816
+    },
+    "safety shoes": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "ap50": 0.0,
+      "ap50_95": 0.0
+    },
+    "safety vest": {
+      "precision": 1.0,
+      "recall": 0.1935078250090551,
+      "ap50": 0.4134607850250308,
+      "ap50_95": 0.3010819487774795
+    },
+    "dump truck": {
+      "precision": 0.8366191934354361,
+      "recall": 0.75,
+      "ap50": 0.7165657142857143,
+      "ap50_95": 0.5025699523809524
+    },
+    "wheel loader": {
+      "precision": 0.9288155812444836,
+      "recall": 0.7272727272727273,
+      "ap50": 0.9593506493506493,
+      "ap50_95": 0.8209435064935064
+    }
+  }
+}
